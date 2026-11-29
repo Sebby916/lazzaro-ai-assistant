@@ -1,67 +1,88 @@
 # LAZZARO A.I. Assistant
 
-**Un assistente di intelligenza artificiale che funziona dentro il tuo PC.**
-Le domande e le risposte non escono dal computer: niente account, niente abbonamenti, niente cloud.
+**An artificial intelligence assistant that runs inside your PC.**
+Questions and answers never leave your computer: no account, no subscription, no cloud.
 
-È pensato per chi ha un **PC normale o economico**: funziona anche **senza scheda video** e con **8 GB di RAM**.
-Alla prima apertura guarda il tuo computer, ti dice cosa serve e ti propone solo i modelli adatti.
+It's made for **ordinary and inexpensive PCs**: it works **without a graphics card** and with **8 GB of RAM**.
+The first time you open it, it looks at your computer, tells you what's needed and suggests only the models that suit it.
 
-## Scarica
+*Versione italiana più sotto · [Italian version below](#italiano)*
 
-👉 **[Scarica l'ultima versione](../../releases/latest)** (file `.zip`, circa 28 MB)
+## Download
 
-## Come si installa
+👉 **[Download the latest version](../../releases/latest)** (`.zip` file, about 28 MB)
 
-1. Scarica lo zip ed **estrai tutta la cartella** (clic destro → *Estrai tutto*).
-2. Fai doppio clic su **"Installa LAZZARO A.I. Assistant"**.
-3. Premi **Installa**. Non serve la password di amministratore.
-4. Alla fine premi **Apri**. La prima volta parte la **configurazione guidata**: analizza il PC, ti mostra i modelli adatti (il consigliato è già scelto) e **chiede il permesso prima di scaricare qualsiasi cosa**.
+## How to install
 
-> **Windows dice "Windows ha protetto il PC"?** Premi *Ulteriori informazioni* → *Esegui comunque*.
-> Succede con i programmi nuovi che non hanno una firma digitale a pagamento.
+1. Download the zip and **extract the whole folder** (right-click → *Extract all*).
+2. Double-click **"Install LAZZARO A.I. Assistant"**.
+3. Press **Install**. No administrator password needed.
+4. At the end press **Open**. The first time, the **setup wizard** starts: it analyzes the PC, shows you the suitable models (the recommended one is already selected) and **asks for permission before downloading anything**.
 
-Il motore che fa funzionare i modelli e i modelli stessi **non sono inclusi**, per tenere il pacchetto leggero:
-l'app li scarica dopo l'installazione, solo con il tuo permesso.
+> **Windows says "Windows protected your PC"?** Press *More info* → *Run anyway*.
+> This happens with new programs that don't have a paid digital signature.
 
-## Requisiti
+The engine that runs the models and the models themselves are **not included**, to keep the package light:
+the app downloads them after installation, only with your permission.
+
+## Language
+
+The app is in **English**. To use it in **Italian**, press **"Italiano"** at the top right of the installation,
+or later in the app: **Options → Appearance → Language**.
+
+## Requirements
 
 | | |
 |---|---|
-| Sistema | Windows 10 o 11 a 64 bit |
-| Memoria (RAM) | almeno 8 GB, con 16 GB va molto meglio |
-| Spazio | circa 0,1 GB per il programma, più i modelli (da 1 a 20 GB) |
-| Internet | solo la prima volta, per scaricare motore e modello |
-| Scheda video | non necessaria (se c'è, viene usata) |
+| System | Windows 10 or 11, 64-bit |
+| Memory (RAM) | at least 8 GB, much better with 16 GB |
+| Disk space | about 0.1 GB for the program, plus the models (1 to 20 GB) |
+| Internet | only the first time, to download the engine and the model |
+| Graphics card | not required (used if present) |
 
-## Dove va a finire
+## Where it goes
 
-- Programma: `%LOCALAPPDATA%\Programs\LAZZARO A.I. Assistant`
-- Modelli, chat e impostazioni: `%LOCALAPPDATA%\LAZZARO A.I. Assistant` (si può scegliere un altro disco)
-- Icone: menu Start e, se vuoi, Desktop
+- Program: `%LOCALAPPDATA%\Programs\LAZZARO A.I. Assistant`
+- Models, chats and settings: `%LOCALAPPDATA%\LAZZARO A.I. Assistant` (another disk can be chosen)
+- Icons: Start menu and, if you want, Desktop
 
-## Come si toglie
+## How to remove it
 
-*Impostazioni di Windows → App → App installate → LAZZARO A.I. Assistant → Disinstalla.*
-Puoi scegliere se tenere modelli e chat, per reinstallare senza riscaricare nulla.
+*Windows Settings → Apps → Installed apps → LAZZARO A.I. Assistant → Uninstall.*
+You can choose whether to keep models and chats, so you can reinstall without downloading anything again.
 
-## Cartella `strumenti`
+## The `strumenti` folder
 
-Contiene due script facoltativi per la "memoria di riserva" di Windows (file di paging), utili sui PC con poca RAM:
+Two optional scripts for the Windows "reserve memory" (page file), useful on PCs with little RAM:
 
-- `imposta-paging.ps1`: imposta un file di paging fisso più grande (si ferma da solo se il disco C: supererebbe il 90%);
-- `ripristina-paging.ps1`: rimette la gestione automatica di Windows.
+- `imposta-paging.ps1`: sets a larger fixed page file (it stops by itself if drive C: would go over 90%);
+- `ripristina-paging.ps1`: restores Windows' automatic management.
 
-Chiedono i permessi di amministratore e richiedono un riavvio. Non sono necessari per usare l'app.
+They ask for administrator permission and need a restart. They are not needed to use the app.
 
-## Segnalazioni e suggerimenti
+## Issues and suggestions
 
-Hai trovato un problema o hai un'idea? Apri una segnalazione nella sezione **[Issues](../../issues)**.
+Found a problem or have an idea? Open an issue in the **[Issues](../../issues)** section (English or Italian).
 
-## Licenza e componenti
+## License and components
 
-LAZZARO A.I. Assistant è **gratuito**: puoi usarlo e condividerlo liberamente.
-Il codice sorgente al momento non è pubblicato.
+LAZZARO A.I. Assistant is **free**: you can use and share it freely. The source code is not published at the moment.
 
-Il pacchetto include componenti di terze parti, ciascuno con la propria licenza:
-Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (licenza BSD), SQLite (pubblico dominio),
-zlib (zlib License), libffi (MIT), runtime Microsoft Visual C++ (ridistribuibile Microsoft).
+The package includes third-party components, each with its own license:
+Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (BSD license), SQLite (public domain),
+zlib (zlib License), libffi (MIT), Microsoft Visual C++ runtime (Microsoft redistributable).
+
+---
+
+<a name="italiano"></a>
+## Italiano
+
+**Un assistente di intelligenza artificiale che funziona dentro il tuo PC.** Le domande e le risposte non escono dal computer: niente account, niente abbonamenti, niente cloud. Funziona anche **senza scheda video** e con **8 GB di RAM**.
+
+**Come si installa:** scarica lo zip da **[Releases](../../releases/latest)**, estrai tutta la cartella, fai doppio clic su **"Install LAZZARO A.I. Assistant"** e premi **Install**.
+L'app è in inglese: per averla **in italiano** premi **"Italiano"** in alto a destra durante l'installazione, oppure dopo, nell'app: **Options → Appearance → Language**.
+
+Se Windows dice "Windows ha protetto il PC": premi *Ulteriori informazioni* → *Esegui comunque*.
+
+Requisiti: Windows 10/11 a 64 bit, almeno 8 GB di RAM; internet solo la prima volta per scaricare motore e modello, e sempre con il tuo permesso.
+Per segnalazioni e suggerimenti: **[Issues](../../issues)**, anche in italiano.
