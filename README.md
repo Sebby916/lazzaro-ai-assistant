@@ -27,8 +27,8 @@ the app downloads them after installation, only with your permission.
 
 ## Language
 
-The app is in **English**. To use it in **Italian**, press **"Italiano"** at the top right of the installation,
-or later in the app: **Options → Appearance → Language**.
+The app starts in the **language of your Windows**: **Italian** if Windows is in Italian, **English** for any other language.
+You can change it at any time: the **"Italiano" / "English"** button at the top right of the installation, or later in the app: **Options → Appearance → Language**.
 
 ## Requirements
 
@@ -80,7 +80,7 @@ zlib (zlib License), libffi (MIT), Microsoft Visual C++ runtime (Microsoft redis
 **Un assistente di intelligenza artificiale che funziona dentro il tuo PC.** Le domande e le risposte non escono dal computer: niente account, niente abbonamenti, niente cloud. Funziona anche **senza scheda video** e con **8 GB di RAM**.
 
 **Come si installa:** scarica lo zip da **[Releases](../../releases/latest)**, estrai tutta la cartella, fai doppio clic su **"Install LAZZARO A.I. Assistant"** e premi **Install**.
-L'app è in inglese: per averla **in italiano** premi **"Italiano"** in alto a destra durante l'installazione, oppure dopo, nell'app: **Options → Appearance → Language**.
+L'app parte nella **lingua di Windows**: in italiano se Windows è in italiano, in inglese con qualsiasi altra lingua. Si può cambiare quando vuoi: pulsante **"Italiano" / "English"** durante l'installazione, oppure nell'app: **Options → Appearance → Language** (o *Opzioni → Aspetto → Lingua*).
 
 Se Windows dice "Windows ha protetto il PC": premi *Ulteriori informazioni* → *Esegui comunque*.
 
