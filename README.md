@@ -30,8 +30,12 @@ the app downloads them after installation, only with your permission.
 
 ## Language
 
-The app starts in the **language of your Windows**: **Italian** if Windows is in Italian, **English** for any other language.
-You can change it at any time: the **"Italiano" / "English"** button at the top right of the installation, or later in the app: **Options → Appearance → Language**.
+The app starts in the **language of your Windows**: **Italian**, **Simplified Chinese** (中文), or **English** for any other language.
+You can change it at any time: **ITA · ENG · 中文** at the top right of the installation, or later in the app: **Options → Appearance → Language**.
+
+## Look
+
+A dark theme by default, in the same style as **DSP Audio Player** (raised buttons and cards, warm colors). In **Options → Appearance → Theme** you can choose **Light**, **Automatic** (follows the light or dark mode of Windows), high contrast or midnight blue.
 
 ## Requirements
 
@@ -68,7 +72,7 @@ They ask for administrator permission and need a restart. They are not needed to
 
 ## Issues and suggestions
 
-Found a problem or have an idea? Open an issue in the **[Issues](../../issues)** section (English or Italian).
+Found a problem or have an idea? Open an issue in the **[Issues](../../issues)** section (English, Italian or Chinese).
 
 ## License and components
 
@@ -88,7 +92,8 @@ zlib (zlib License), libffi (MIT), Microsoft Visual C++ runtime (Microsoft redis
 **Un assistente di intelligenza artificiale che funziona dentro il tuo PC.** Le domande e le risposte non escono dal computer: niente account, niente abbonamenti, niente cloud. Funziona anche **senza scheda video** e con **8 GB di RAM**.
 
 **Come si installa:** scarica lo zip da **[Releases](../../releases/latest)**, estrai tutta la cartella, fai doppio clic su **"Install LAZZARO A.I. Assistant"** e premi **Install**.
-L'app parte nella **lingua di Windows**: in italiano se Windows è in italiano, in inglese con qualsiasi altra lingua. Si può cambiare quando vuoi: pulsante **"Italiano" / "English"** durante l'installazione, oppure nell'app: **Options → Appearance → Language** (o *Opzioni → Aspetto → Lingua*).
+L'app parte nella **lingua di Windows**: italiano, cinese semplificato (中文), altrimenti inglese. Si può cambiare quando vuoi: **ITA · ENG · 中文** in alto a destra durante l'installazione, oppure nell'app: *Opzioni → Aspetto → Lingua*.
+Aspetto: tema scuro di base, nello stile di **DSP Audio Player**; in *Opzioni → Aspetto → Tema* anche **Chiaro** e **Automatico** (segue Windows).
 
 Se Windows dice "Windows ha protetto il PC": premi *Ulteriori informazioni* → *Esegui comunque*.
 
