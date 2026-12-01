@@ -22,6 +22,9 @@ The first time you open it, it looks at your computer, tells you what's needed a
 > **Windows says "Windows protected your PC"?** Press *More info* → *Run anyway*.
 > This happens with new programs that don't have a paid digital signature.
 
+**Check that the zip is really the published one.** On the [release page](../../releases/latest), next to the zip, GitHub shows its fingerprint (`sha256:…`).
+In PowerShell, in the folder where you downloaded it, run `Get-FileHash .\LAZZARO-AI-Assistant-*-Windows.zip`: the *Hash* must be the same (upper or lower case doesn't matter). If it's different, don't open the file.
+
 The engine that runs the models and the models themselves are **not included**, to keep the package light:
 the app downloads them after installation, only with your permission.
 
@@ -45,6 +48,9 @@ You can change it at any time: the **"Italiano" / "English"** button at the top 
 - Program: `%LOCALAPPDATA%\Programs\LAZZARO A.I. Assistant`
 - Models, chats and settings: `%LOCALAPPDATA%\LAZZARO A.I. Assistant` (another disk can be chosen)
 - Icons: Start menu and, if you want, Desktop
+
+Chats are saved only on your PC, as normal files that are **not encrypted**: anyone who can open your Windows account can read them.
+To protect them if the PC is lost or stolen, turn on Windows *Device encryption* or *BitLocker*.
 
 ## How to remove it
 
@@ -83,6 +89,10 @@ zlib (zlib License), libffi (MIT), Microsoft Visual C++ runtime (Microsoft redis
 L'app parte nella **lingua di Windows**: in italiano se Windows è in italiano, in inglese con qualsiasi altra lingua. Si può cambiare quando vuoi: pulsante **"Italiano" / "English"** durante l'installazione, oppure nell'app: **Options → Appearance → Language** (o *Opzioni → Aspetto → Lingua*).
 
 Se Windows dice "Windows ha protetto il PC": premi *Ulteriori informazioni* → *Esegui comunque*.
+
+**Per controllare che lo zip sia proprio quello pubblicato:** nella pagina della release, accanto al file, GitHub mostra la sua impronta (`sha256:…`). In PowerShell, nella cartella dove l'hai scaricato, `Get-FileHash .\LAZZARO-AI-Assistant-*-Windows.zip` deve dare lo stesso valore. Se è diverso, non aprire il file.
+
+Le chat restano solo sul tuo PC, in `%LOCALAPPDATA%\LAZZARO A.I. Assistant`, come file normali **non cifrati**: le può leggere chi apre il tuo account di Windows. Per proteggerle in caso di furto o smarrimento del PC, attiva la *Crittografia dispositivo* o *BitLocker* di Windows.
 
 Requisiti: Windows 10/11 a 64 bit, almeno 8 GB di RAM; internet solo la prima volta per scaricare motore e modello, e sempre con il tuo permesso.
 Per segnalazioni e suggerimenti: **[Issues](../../issues)**, anche in italiano.
