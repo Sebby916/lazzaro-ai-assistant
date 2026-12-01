@@ -1,0 +1,31 @@
+LAZZARO A.I. Assistant
+Copyright (c) 2026 Sebby916. All rights reserved.
+
+THE APP
+The app is distributed free of charge. It may be downloaded, installed
+and used for free, and shared unmodified, but it may not be sold,
+modified, decompiled or redistributed under another name.
+
+The app is provided "as is", without warranty of any kind. In no event
+shall the copyright holder be liable for any claim, damages or other
+liability arising from the use of the app, of the AI models or of the
+answers they give.
+
+SOURCE CODE
+The source code of the app is confidential and proprietary and is not
+published. No permission is granted to copy, modify, publish or
+distribute it, in whole or in part.
+
+THIRD-PARTY COMPONENTS
+The app includes or downloads third-party components, each under its own
+licence: Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (BSD
+licence), SQLite (public domain), zlib (zlib License), libffi (MIT),
+Microsoft Visual C++ runtime (Microsoft redistributable), llama.cpp
+(MIT) and the Qwen3 models (Apache License 2.0).
+
+---
+
+Italiano: l'app è gratuita; puoi scaricarla, usarla e condividerla senza
+modificarla. Non può essere venduta, modificata, decompilata o
+ridistribuita con un altro nome. È fornita «così com'è», senza garanzia.
+Il codice sorgente non è pubblico.
