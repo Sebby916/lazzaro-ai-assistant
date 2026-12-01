@@ -72,7 +72,9 @@ Found a problem or have an idea? Open an issue in the **[Issues](../../issues)**
 
 ## License and components
 
-LAZZARO A.I. Assistant is **free**: you can use and share it freely. The source code is not published at the moment.
+LAZZARO A.I. Assistant is developed by **Sebby916** and is **free**: you can use it and share it unmodified.
+It may not be sold, modified or redistributed under another name. The source code is not published at the moment.
+Full text: [LICENSE.txt](LICENSE.txt).
 
 The package includes third-party components, each with its own license:
 Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (BSD license), SQLite (public domain),
@@ -96,3 +98,5 @@ Le chat restano solo sul tuo PC, in `%LOCALAPPDATA%\LAZZARO A.I. Assistant`, com
 
 Requisiti: Windows 10/11 a 64 bit, almeno 8 GB di RAM; internet solo la prima volta per scaricare motore e modello, e sempre con il tuo permesso.
 Per segnalazioni e suggerimenti: **[Issues](../../issues)**, anche in italiano.
+
+LAZZARO A.I. Assistant è sviluppato da **Sebby916** ed è **gratuito**: puoi usarlo e condividerlo senza modificarlo. Non può essere venduto, modificato o ridistribuito con un altro nome. Il codice sorgente per ora non è pubblico. Testo completo: [LICENSE.txt](LICENSE.txt).
