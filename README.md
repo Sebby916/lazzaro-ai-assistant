@@ -81,8 +81,12 @@ It may not be sold, modified or redistributed under another name. The source cod
 Full text: [LICENSE.txt](LICENSE.txt).
 
 The package includes third-party components, each with its own license:
-Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (BSD license), SQLite (public domain),
-zlib (zlib License), libffi (MIT), Microsoft Visual C++ runtime (Microsoft redistributable).
+Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (BSD-style), SQLite (public domain),
+zlib, bzip2, libffi, expat, mpdecimal, Zstandard, xz (permissive licenses), PyInstaller bootloader
+(GPL 2.0 with the bootloader exception), Microsoft Visual C++ runtime (Microsoft redistributable).
+The engine, llama.cpp (MIT License), is downloaded separately, only with your permission. The AI models are
+chosen by you: each one has its own license, decided by whoever publishes it.
+Full texts: `THIRD-PARTY-NOTICES.txt` in the installation folder, and in the app: *Help → About → Full license texts*.
 
 ---
 
@@ -104,4 +108,4 @@ Le chat restano solo sul tuo PC, in `%LOCALAPPDATA%\LAZZARO A.I. Assistant`, com
 Requisiti: Windows 10/11 a 64 bit, almeno 8 GB di RAM; internet solo la prima volta per scaricare motore e modello, e sempre con il tuo permesso.
 Per segnalazioni e suggerimenti: **[Issues](../../issues)**, anche in italiano.
 
-LAZZARO A.I. Assistant è sviluppato da **Sebby916** ed è **gratuito**: puoi usarlo e condividerlo senza modificarlo. Non può essere venduto, modificato o ridistribuito con un altro nome. Il codice sorgente per ora non è pubblico. Testo completo: [LICENSE.txt](LICENSE.txt).
+LAZZARO A.I. Assistant è sviluppato da **Sebby916** ed è **gratuito**: puoi usarlo e condividerlo senza modificarlo. Non può essere venduto, modificato o ridistribuito con un altro nome. Il codice sorgente per ora non è pubblico. Testo completo: [LICENSE.txt](LICENSE.txt). Le licenze dei componenti inclusi sono in `THIRD-PARTY-NOTICES.txt` e nell'app: *Aiuto → Informazioni → Testi completi delle licenze*.
