@@ -17,7 +17,7 @@ The first time you open it, it looks at your computer, tells you what's needed a
 | Your computer | File |
 |---|---|
 | Windows 10/11 | `LAZZARO-AI-Assistant-…-Windows.zip` (about 28 MB) |
-| Mac with Apple chip (M1, M2, M3, M4…) | `LAZZARO-AI-Assistant-…-macOS-arm64.dmg` (about 17 MB) |
+| Mac with Apple chip (M1 to M6, also Pro, Max and Ultra) | `LAZZARO-AI-Assistant-…-macOS-arm64.dmg` (about 17 MB) |
 | Mac with Intel processor | `LAZZARO-AI-Assistant-…-macOS-x64.dmg` (about 17 MB) |
 
 ## How to install (Windows)
@@ -74,7 +74,7 @@ A dark theme by default, in the same style as **DSP Audio Player** (raised butto
 | System | Windows 10 or 11, 64-bit · macOS 12 or later, Apple chip or Intel (tested on macOS 15, 26 and 27) |
 | Memory (RAM) | at least 8 GB, much better with 16 GB |
 | Disk space | about 0.1 GB for the program, plus the models (1 to 20 GB) |
-| Internet | only the first time, to download the engine and the model |
+| Internet | only to download the engine and the models you choose (from Hugging Face or, if you choose it, ModelScope), always with your permission |
 | Graphics card | not required (used if present) |
 
 ## Where it goes
@@ -112,8 +112,10 @@ Full text: [LICENSE.txt](LICENSE.txt).
 
 The package includes third-party components, each with its own license:
 Python (PSF License), OpenSSL (Apache License 2.0), Tcl/Tk (BSD-style), SQLite (public domain),
-zlib, bzip2, libffi, expat, mpdecimal, Zstandard, xz (permissive licenses), PyInstaller bootloader
-(GPL 2.0 with the bootloader exception), Microsoft Visual C++ runtime (Microsoft redistributable);
+zlib, bzip2, libffi, expat, mpdecimal, Zstandard, xz (permissive licenses), PyInstaller bootloader in the
+installer (GPL 2.0 with the bootloader exception), Nuitka runtime library in the program (AGPL 3.0 with the
+Nuitka Runtime Library Exception, which allows programs of any license), Microsoft Visual C++ runtime
+(Microsoft redistributable);
 Mac version only: psutil (BSD 3-Clause).
 The engine, llama.cpp (MIT License), is downloaded separately, only with your permission. The AI models are
 chosen by you: each one has its own license, decided by whoever publishes it.
@@ -142,7 +144,7 @@ Se Windows dice "Windows ha protetto il PC": premi *Ulteriori informazioni* → 
 
 Conversazioni e ricordi restano solo sul tuo PC, in `%LOCALAPPDATA%\LAZZARO A.I. Assistant`, **cifrati** con il tuo account di Windows: copiati su un altro PC o aperti da un altro utente non si leggono. Chi entra con il *tuo* account di Windows può leggerli, come i tuoi documenti: proteggi l'account con una password o Windows Hello. Le copie che salvi tu (*Salva una copia*, *Esporta*) sono file normali, non cifrati.
 
-Requisiti: Windows 10/11 a 64 bit oppure macOS 12 o successivo, almeno 8 GB di RAM; internet solo la prima volta per scaricare motore e modello, e sempre con il tuo permesso.
+Requisiti: Windows 10/11 a 64 bit oppure macOS 12 o successivo, almeno 8 GB di RAM; internet solo per scaricare il motore e i modelli che scegli (da Hugging Face o, se lo scegli, da ModelScope), sempre con il tuo permesso.
 Per segnalazioni e suggerimenti: **[Issues](../../issues)**, anche in italiano.
 
 LAZZARO A.I. Assistant è sviluppato da **Sebby916** ed è **gratuito**: puoi usarlo e condividerlo senza modificarlo. Non può essere venduto, modificato o ridistribuito con un altro nome. Il codice sorgente per ora non è pubblico. Testo completo: [LICENSE.txt](LICENSE.txt). Le licenze dei componenti inclusi sono in `THIRD-PARTY-NOTICES.txt` e nell'app: *Aiuto → Informazioni → Testi completi delle licenze*.
