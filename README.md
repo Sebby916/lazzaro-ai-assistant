@@ -28,6 +28,13 @@ In PowerShell, in the folder where you downloaded it, run `Get-FileHash .\LAZZAR
 The engine that runs the models and the models themselves are **not included**, to keep the package light:
 the app downloads them after installation, only with your permission.
 
+## Memory, like the well-known AI assistants
+
+- **Conversations save themselves**: find them in **File → Conversations** (Ctrl+O), with search, projects and a short summary of each.
+- **LAZZARO learns by itself** who you are (name, job, preferences) and how your **projects** are going: when a conversation ends, it rereads it with the model on your PC, only while the model is free. Say "**remember that…**" and it learns it right away.
+- Choose the **project** of a conversation above the question box: the answers know its notes.
+- Everything stays on your PC, **encrypted**. In **Options → Memories** you can see, correct, turn off or delete everything.
+
 ## Language
 
 The app starts in the **language of your Windows**: **Italian**, **Simplified Chinese** (中文), or **English** for any other language.
@@ -53,8 +60,8 @@ A dark theme by default, in the same style as **DSP Audio Player** (raised butto
 - Models, chats and settings: `%LOCALAPPDATA%\LAZZARO A.I. Assistant` (another disk can be chosen)
 - Icons: Start menu and, if you want, Desktop
 
-Chats are saved only on your PC, as normal files that are **not encrypted**: anyone who can open your Windows account can read them.
-To protect them if the PC is lost or stolen, turn on Windows *Device encryption* or *BitLocker*.
+Conversations and memories are saved only on your PC, **encrypted** with your Windows account (DPAPI): copied to another PC or opened by another user, they cannot be read.
+Anyone who signs in with *your* Windows account can read them, like your documents: protect the account with a password or Windows Hello. The copies you save yourself (*Save a copy*, *Export*) are normal files, not encrypted.
 
 ## How to remove it
 
@@ -103,7 +110,9 @@ Se Windows dice "Windows ha protetto il PC": premi *Ulteriori informazioni* → 
 
 **Per controllare che lo zip sia proprio quello pubblicato:** nella pagina della release, accanto al file, GitHub mostra la sua impronta (`sha256:…`). In PowerShell, nella cartella dove l'hai scaricato, `Get-FileHash .\LAZZARO-AI-Assistant-*-Windows.zip` deve dare lo stesso valore. Se è diverso, non aprire il file.
 
-Le chat restano solo sul tuo PC, in `%LOCALAPPDATA%\LAZZARO A.I. Assistant`, come file normali **non cifrati**: le può leggere chi apre il tuo account di Windows. Per proteggerle in caso di furto o smarrimento del PC, attiva la *Crittografia dispositivo* o *BitLocker* di Windows.
+**Memoria come le IA classiche:** le conversazioni si salvano da sole (*File → Conversazioni*, Ctrl+O) e LAZZARO impara da solo chi sei e a che punto sono i tuoi **progetti**, con il modello sul tuo PC e solo quando è libero; con «**ricordati che…**» impara subito. Sopra la casella della domanda scegli il progetto della conversazione. Tutto si vede, si corregge e si cancella in *Opzioni → Ricordi*.
+
+Conversazioni e ricordi restano solo sul tuo PC, in `%LOCALAPPDATA%\LAZZARO A.I. Assistant`, **cifrati** con il tuo account di Windows: copiati su un altro PC o aperti da un altro utente non si leggono. Chi entra con il *tuo* account di Windows può leggerli, come i tuoi documenti: proteggi l'account con una password o Windows Hello. Le copie che salvi tu (*Salva una copia*, *Esporta*) sono file normali, non cifrati.
 
 Requisiti: Windows 10/11 a 64 bit, almeno 8 GB di RAM; internet solo la prima volta per scaricare motore e modello, e sempre con il tuo permesso.
 Per segnalazioni e suggerimenti: **[Issues](../../issues)**, anche in italiano.
